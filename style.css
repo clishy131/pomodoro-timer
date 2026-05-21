@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: transparent;
+  user-select: none;
+  -webkit-app-region: no-drag;
+}
+
+#app {
+  width: 220px;
+  margin: 8px auto;
+  padding: 0;
+  background: rgba(28, 28, 30, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+#drag-bar {
+  height: 8px;
+  -webkit-app-region: drag;
+  cursor: grab;
+}
+
+.mode-indicator {
+  text-align: center;
+  font-size: 13px;
+  padding: 4px 0 2px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.mode-indicator.work {
+  color: #ff9f43;
+}
+
+.mode-indicator.break {
+  color: #2ed573;
+}
+
+.timer {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 200;
+  font-variant-numeric: tabular-nums;
+  color: #ffffff;
+  padding: 8px 0 4px;
+  letter-spacing: 2px;
+  font-family: 'SF Mono', 'Menlo', 'Monaco', monospace;
+}
+
+.progress-bar {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 6px 20px;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 2px;
+}
+
+.work-fill {
+  background: linear-gradient(90deg, #ff9f43, #ff6b6b);
+}
+
+.break-fill {
+  background: linear-gradient(90deg, #2ed573, #7bed9f);
+}
+
+.cycle-info {
+  text-align: center;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.4);
+  padding: 4px 0;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 8px 0 16px;
+}
+
+.btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.btn:active {
+  transform: scale(0.93);
+}
+
+.btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-btn:hover {
+  background: rgba(255, 107, 107, 0.5);
+  color: #fff;
+}

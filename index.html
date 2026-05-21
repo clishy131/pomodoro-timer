@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="drag-bar"></div>
+    <div class="mode-indicator" id="modeText">🍅 专注</div>
+    <div class="timer" id="timer">25:00</div>
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="cycle-info" id="cycleInfo">第 1 轮</div>
+    <div class="controls">
+      <button class="btn" id="btnStart" title="开始">▶</button>
+      <button class="btn" id="btnPause" title="暂停" disabled>⏸</button>
+      <button class="btn" id="btnReset" title="重置">↺</button>
+    </div>
+    <button class="close-btn" id="btnClose">✕</button>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
